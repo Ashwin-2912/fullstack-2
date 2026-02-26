@@ -1,0 +1,29 @@
+.container {
+  text-align: center;
+  padding: 40px;
+}
+
+.card {
+  border: 1px solid #ccc;
+  padding: 20px;
+  margin: 20px auto;
+  width: 350px;
+  border-radius: 10px;
+  background: white;
+}
+
+.admin {
+  background: #eef7ff;
+}
+
+button {
+  padding: 8px 15px;
+  margin-top: 5px;
+  cursor: pointer;
+}
+
+input {
+  width: 90%;
+  padding: 8px;
+  margin: 5px;
+}
